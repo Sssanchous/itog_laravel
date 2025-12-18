@@ -1,0 +1,1 @@
+<?php /**PATH C:\Users\alex1\Downloads\4-5-6itog\lab6\resources\views/layouts/navigation.blade.php ENDPATH**/ ?>
